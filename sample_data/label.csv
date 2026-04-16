@@ -1,0 +1,16 @@
+customer_id,city,payment_method,segment,region
+1,New York,Credit Card,Premium,North
+2,new york,credit card,premium,north
+3,NEW YORK,Credit-Card,Premium , NORTH
+4,Los Angeles,Cash,Standard,West
+5,los angeles,cash,standard,west
+6,LosAngeles,CASH,Standard , WEST
+7,San Francisco,Debit Card,Basic,South
+8,san francisco,debit card,basic,south
+9,San-Francisco,Debit-Card,Basic , SOUTH
+10,Chicago,UPI,Enterprise,East
+11,chicago,upi,enterprise,east
+12,CHICAGO,Upi,Enterprise , EAST
+13,Austin,Bank Transfer,SMB,Central
+14,austin,bank transfer,smb,central
+15,AUSTIN,Bank-Transfer,SMB , CENTRAL

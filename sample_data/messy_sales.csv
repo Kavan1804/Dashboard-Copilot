@@ -1,0 +1,8 @@
+Order ID,Customer Name,Age,Email,Region,Sales,Order Date,Active
+1001,Alice,29,alice@email.com,North,250,2024-01-05,Yes
+1002,Bob,34,,south,300,2024-01-07,Yes
+1003,Charlie,,charlie@email.com,South,500,2024/01/10,No
+1004,David,41,david@email,East,1200,not_a_date,Yes
+1005,Eve,29,eve@email.com,east,250,2024-01-11,1
+1005,Eve,29,eve@email.com,east,250,2024-01-11,1
+1006,Frank,999,frank@email.com,West,99999,2024-01-12,True
